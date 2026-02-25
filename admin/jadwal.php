@@ -5,7 +5,7 @@ require_login(['admin']);
 $title        = 'Jadwal';
 $currentPage  = 'jadwal';
 $roleBasePath = '/admin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // --- 1. SETUP DATE & TIMELINE ---
 // Default anchor date is Today. 

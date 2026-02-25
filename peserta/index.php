@@ -6,7 +6,7 @@ $user          = current_user();
 $title         = 'Dashboard Peserta';
 $currentPage   = 'dashboard';
 $roleBasePath  = '/peserta';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // --- Simulated Data for Dashboard ---
 

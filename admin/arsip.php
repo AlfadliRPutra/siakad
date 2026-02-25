@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Arsip Data';
 $currentPage  = 'arsip';
 $roleBasePath = '/admin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Mock Data: Kelas Selesai
 $archived_classes = [

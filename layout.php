@@ -4,7 +4,7 @@ require_once __DIR__ . '/config.php';
 
 $user = current_user();
 if (!$user) {
-    header('Location: /siakad/login.php');
+    header('Location: /login.php');
     exit;
 }
 
@@ -12,7 +12,7 @@ $title        = $title        ?? 'SIAKAD LPK';
 $content      = $content      ?? '';
 $currentPage  = $currentPage  ?? '';
 $roleBasePath = $roleBasePath ?? ''; // misal: '/admin', '/superadmin', dst
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 ?>
 <!doctype html>
 <html lang="id">

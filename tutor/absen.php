@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Buka Absen';
 $currentPage  = 'absen';
 $roleBasePath = '/tutor';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 ob_start();
 ?>

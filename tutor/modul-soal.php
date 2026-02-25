@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Modul Soal';
 $currentPage  = 'modul-soal';
 $roleBasePath = '/tutor';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Dummy Data
 $pakets = [

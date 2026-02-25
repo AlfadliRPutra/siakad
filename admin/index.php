@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Dashboard Admin';
 $currentPage  = 'dashboard';
 $roleBasePath = '/admin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Simulated Data
 $stats = [

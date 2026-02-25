@@ -7,7 +7,7 @@ $tab = $_GET['tab'] ?? 'active';
 $title = ($tab === 'completed') ? 'Riwayat Ujian' : 'Tugas & Ujian';
 $currentPage  = 'tugas';
 $roleBasePath = '/peserta';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Simulated Data
 $allExams = [

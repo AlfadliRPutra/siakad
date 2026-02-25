@@ -6,7 +6,7 @@ $user = current_user();
 $title        = 'Penilaian Ujian';
 $currentPage  = 'penilaian-ujian';
 $roleBasePath = '/tutor';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Dummy Data: Exams
 $exams = [

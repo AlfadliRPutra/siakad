@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'System Logs';
 $currentPage  = 'logs';
 $roleBasePath = '/superadmin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Dummy Logs
 $logs = [

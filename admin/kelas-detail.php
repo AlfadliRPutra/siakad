@@ -45,7 +45,7 @@ $sessions = [
 $title        = 'Detail Kelas: ' . $class_data['code'];
 $currentPage  = 'kelas';
 $roleBasePath = '/admin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 ob_start();
 ?>

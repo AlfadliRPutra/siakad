@@ -11,19 +11,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $user = current_user();
         switch ($user['role']) {
             case 'superadmin':
-                header('Location: /siakad/superadmin/index.php');
+                header('Location: /superadmin/index.php');
                 break;
             case 'admin':
-                header('Location: /siakad/admin/index.php');
+                header('Location: /admin/index.php');
                 break;
             case 'tutor':
-                header('Location: /siakad/tutor/index.php');
+                header('Location: /tutor/index.php');
                 break;
             case 'peserta':
-                header('Location: /siakad/peserta/index.php');
+                header('Location: /peserta/index.php');
                 break;
             default:
-                header('Location: /siakad/index.php');
+                header('Location: /index.php');
         }
         exit;
     } else {
@@ -32,7 +32,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 if (current_user()) {
-    header('Location: /siakad/index.php');
+    header('Location: /index.php');
     exit;
 }
 ?>

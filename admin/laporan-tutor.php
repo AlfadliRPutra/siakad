@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Laporan Kinerja Tutor';
 $currentPage  = 'laporan-tutor';
 $roleBasePath = '/admin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // --- MOCK DATA ---
 

@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Manajemen User Admin';
 $currentPage  = 'users';
 $roleBasePath = '/superadmin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Dummy Users Data
 $users = [

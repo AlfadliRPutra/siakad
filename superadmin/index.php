@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Superadmin Dashboard';
 $currentPage  = 'dashboard';
 $roleBasePath = '/superadmin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Dummy Stats
 $stats = [

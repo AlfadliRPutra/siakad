@@ -5,7 +5,7 @@ require_login(['admin']);
 $title = 'Manajemen Ruangan';
 $currentPage = 'ruangan';
 $roleBasePath = '/admin';
-$baseUrl = '/siakad';
+$baseUrl = '';
 
 // Mock Data Ruangan
 $rooms = [

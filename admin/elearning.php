@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'E-Learning & Tugas';
 $currentPage  = 'elearning';
 $roleBasePath = '/admin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // --- Simulated Data ---
 $materials = [

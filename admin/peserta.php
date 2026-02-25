@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Manajemen Peserta';
 $currentPage  = 'peserta';
 $roleBasePath = '/admin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Simulated Student Data
 $students = [

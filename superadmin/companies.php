@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Manajemen LPK';
 $currentPage  = 'companies';
 $roleBasePath = '/superadmin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Dummy Data LPK
 $companies = [

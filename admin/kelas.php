@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Manajemen Kelas';
 $currentPage  = 'kelas';
 $roleBasePath = '/admin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Simulated Data Classes
 $classes = [

@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Jadwal Saya';
 $currentPage  = 'jadwal';
 $roleBasePath = '/peserta';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Simulated Schedule Data
 $upcomingSchedules = [

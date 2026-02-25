@@ -37,7 +37,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $destPath = $uploadDir . $newFileName;
             
             if (move_uploaded_file($_FILES['avatar']['tmp_name'], $destPath)) {
-                $_SESSION['user']['avatar'] = '/siakad/uploads/avatars/' . $newFileName;
+                $_SESSION['user']['avatar'] = '/uploads/avatars/' . $newFileName;
                 $success_msg = 'Foto profil berhasil diperbarui.';
             } else {
                 $error_msg = 'Gagal mengunggah foto.';
@@ -84,7 +84,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 $title        = 'Pengaturan Akun';
 $currentPage  = 'akun';
 $roleBasePath = '/peserta';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 ob_start();
 ?>

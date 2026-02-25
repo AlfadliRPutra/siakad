@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'WA Reminder';
 $currentPage  = 'wa-reminder';
 $roleBasePath = '/admin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // --- MOCK DATA ---
 

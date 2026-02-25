@@ -3,22 +3,22 @@ require_once __DIR__ . '/config.php';
 
 $user = current_user();
 if (!$user) {
-    header('Location: /siakad/login.php');
+    header('Location: /login.php');
     exit;
 }
 
 switch ($user['role']) {
     case 'superadmin':
-        header('Location: /siakad/superadmin/index.php');
+        header('Location: /superadmin/index.php');
         break;
     case 'admin':
-        header('Location: /siakad/admin/index.php');
+        header('Location: /admin/index.php');
         break;
     case 'tutor':
-        header('Location: /siakad/tutor/index.php');
+        header('Location: /tutor/index.php');
         break;
     case 'peserta':
-        header('Location: /siakad/peserta/index.php');
+        header('Location: /peserta/index.php');
         break;
     default:
         echo "Role tidak dikenali.";

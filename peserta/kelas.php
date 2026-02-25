@@ -7,7 +7,7 @@ $tab = $_GET['tab'] ?? 'active';
 $title = ($tab === 'completed') ? 'Riwayat Kelas' : 'Kelas & Materi';
 $currentPage  = 'kelas';
 $roleBasePath = '/peserta';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Simulated Data
 $stats = [

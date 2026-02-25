@@ -44,7 +44,7 @@ for ($i = 7; $i <= 20; $i++) {
 $title        = 'Monitoring Ujian';
 $currentPage  = 'ujian';
 $roleBasePath = '/admin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 ob_start();
 ?>

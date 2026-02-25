@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Ujian & Evaluasi';
 $currentPage  = 'ujian';
 $roleBasePath = '/admin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // --- Simulated Data ---
 $exams = [

@@ -6,7 +6,7 @@ $user = current_user();
 $title        = 'Detail Kelas';
 $currentPage  = 'kelas-aktif';
 $roleBasePath = '/tutor';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 $classId = $_GET['id'] ?? 'CLS-001';
 

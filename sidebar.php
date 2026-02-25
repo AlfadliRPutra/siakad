@@ -8,7 +8,7 @@ function is_active(string $page, string $currentPage): string {
 }
 
 $roleBasePath = $roleBasePath ?? '';
-$baseUrl      = $baseUrl      ?? '/siakad';
+$baseUrl      = $baseUrl      ?? '';
 ?>
 <!-- Overlay untuk mobile -->
 <div class="app-sidebar-overlay d-lg-none"></div>

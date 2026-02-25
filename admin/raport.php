@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Raport & Sertifikat';
 $currentPage  = 'raport';
 $roleBasePath = '/admin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // --- Simulated Data ---
 $classes = [

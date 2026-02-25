@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Manajemen Template';
 $currentPage  = 'template-raport';
 $roleBasePath = '/admin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Mock Data Templates
 $templates = [

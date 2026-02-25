@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Editor Template';
 $currentPage  = 'template-raport'; // Keep parent menu active
 $roleBasePath = '/admin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Mock get data by ID
 $templateId = $_GET['id'] ?? 'new';

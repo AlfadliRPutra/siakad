@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Arsip Kelas';
 $currentPage  = 'arsip-kelas';
 $roleBasePath = '/tutor';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 ob_start();
 ?>

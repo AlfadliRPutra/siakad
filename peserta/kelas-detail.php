@@ -8,7 +8,7 @@ $namaKelas    = 'Operator Komputer';
 $title        = 'Kelas: ' . $namaKelas;
 $currentPage  = 'kelas';
 $roleBasePath = '/peserta';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Simulated Data
 $moduleInfo = [

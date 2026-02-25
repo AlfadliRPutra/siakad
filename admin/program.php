@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Program & Modul';
 $currentPage  = 'program';
 $roleBasePath = '/admin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Simulated Data
 $programs = [

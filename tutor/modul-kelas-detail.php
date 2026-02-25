@@ -7,7 +7,7 @@ $kodeModul    = $_GET['kode'] ?? 'MOD-OM-01';
 $title        = 'Kelola Modul: ' . $kodeModul;
 $currentPage  = 'modul-kelas';
 $roleBasePath = '/tutor';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Dummy Module Info
 $moduleInfo = [

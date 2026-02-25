@@ -8,7 +8,7 @@ $namaUjian    = 'Tryout TPA – Digital Marketing';
 $title        = 'Ruang Ujian: ' . $namaUjian;
 $currentPage  = 'tugas';
 $roleBasePath = '/peserta';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 ob_start();
 ?>

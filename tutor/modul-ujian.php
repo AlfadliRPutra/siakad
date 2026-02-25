@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Modul Ujian';
 $currentPage  = 'modul-ujian';
 $roleBasePath = '/tutor';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Dummy data modul ujian
 $modulUjianList = [

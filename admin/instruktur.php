@@ -6,7 +6,7 @@ $user         = current_user();
 $title        = 'Manajemen Instruktur';
 $currentPage  = 'instruktur';
 $roleBasePath = '/admin';
-$baseUrl      = '/siakad';
+$baseUrl      = '';
 
 // Simulated Tutor Data
 $tutors = [
